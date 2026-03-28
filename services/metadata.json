@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AWS DevOps Master Interview",
+  "description": "A high-fidelity 18-minute AWS DevOps mock interview. Featuring persistent sessions, screen wake lock, and auto-nudge AI technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
